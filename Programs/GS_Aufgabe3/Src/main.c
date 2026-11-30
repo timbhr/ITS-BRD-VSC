@@ -30,6 +30,7 @@
 #include "input.h"        /* ask_transport, init_input */
 #include "usb_clock_config.h"
 #include <timer.h>
+#include "bmp_app.h"
 
 /**
  * @brief  Main program
@@ -54,17 +55,19 @@ int main(void) {
    show_s5_hint();
    wait_for_s_i(BUTTON_S5); // erst S5 (PF5) startet die Uebertragung des ersten Bilds
 
-   while (1) {
-      /* Naechste Datei oeffnen, BITMAP-Header einlesen + pruefen und auf dem
-         Display ausgeben; danach wartet input_file_header() selbst ohne
-         Textausgabe auf S5 (PF5) und loescht dann das Display -- ein
-         Tastendruck (egal wie lange) genuegt fuer den naechsten Header. */
-      if (EOK != input_file_header()) {
-         /* Fehler wurde bereits im Error-Handler auf dem LCD gemeldet und
-            die laufende Operation abgebrochen; Meldung stehen lassen, erst
-            S5 (PF5) fordert die naechste Datei an. */
-         wait_for_s_i(BUTTON_S5);
+   while (1) 
+   {
+      GUI_clear(BLACK);                 /* adjust the color macro */
+      
+      
+      open_nxt_file();                  /* next picture from the PC */
+
+      if (EOK != handle_picture()) {
+         /* The error is already shown on the LCD by my_err_handler.
+            Nothing else to do here, the message stays visible. */
       }
+
+      wait_for_s_i(BUTTON_S5);          /* picture or error stays until S5 is pressed */
    }
 }
 // EOF

@@ -1,13 +1,13 @@
 /**
  ******************************************************************************
- * @file    colorTable.c
+ * @file    lineHandling.c
  * @author  Tim Behrens, Nishan Khatiwada
  * @brief   Aufgabe 3
- *          Color table (palette) of 8 bit BMP files
+ *          Scaling of image lines to the display size (box algorithm)
  * @date    November 2026
  ******************************************************************************
  */
 
-#include "colorTable.h"
+#include "lineHandling.h"
 
 // EOF

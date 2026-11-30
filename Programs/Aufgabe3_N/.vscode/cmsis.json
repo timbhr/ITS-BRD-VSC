@@ -1,0 +1,9 @@
+{
+    "targetSet": {
+        "Aufgabe3_N": {
+            "activeTargetType": "ITSboard"
+        }
+    },
+    "activeSolution": "../Aufgabe3_N.csolution.yml",
+    "activeTarget": "ITSboard"
+}
