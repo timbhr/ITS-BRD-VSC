@@ -26,7 +26,7 @@
  * @retval COL_TAB_ERR Invalid color table
  * @retval FORMAT_ERR Error in the pixel data
  */
-int handle_picture_error(void);
+int handle_picture(void);
 
 #endif // BMPAPP_H
 

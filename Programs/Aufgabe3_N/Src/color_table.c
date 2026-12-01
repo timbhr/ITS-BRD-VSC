@@ -3,7 +3,7 @@
  * @file    color_table.c
  * @author  Tim Behrens, Nishan Khatiwada
  * @brief   Aufgabe 3
- *          Processing sequence for one picture
+ *          Color table (palette) of 8 bit BMP files
  * @date    November 2026
  ******************************************************************************
  */

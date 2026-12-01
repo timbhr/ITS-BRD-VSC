@@ -211,6 +211,9 @@ project:
         - file: Src/color_table.c
         - file: Src/compressed_BMP.c
         - file: Src/pixel_output.c
+        - file: Src/LCD_buffered_output.c
+        - file: Src/line_buffer.c
+        - file: Src/line_handling.c
 
 
   components:

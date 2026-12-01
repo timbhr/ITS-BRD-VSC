@@ -1,6 +1,6 @@
 /**
  ******************************************************************************
- * @file    LCDbufferedOutput.h
+ * @file    LCD_buffered_output.h
  * @author  Tim Behrens, Nishan Khatiwada
  * @brief   Aufgabe 3
  *          Buffered line by line output to the LCD
@@ -8,8 +8,8 @@
  ******************************************************************************
  */
 
-#ifndef LCDBUFFEREDOUTPUT_H
-#define LCDBUFFEREDOUTPUT_H
+#ifndef LCD_BUFFERED_OUTPUT_H
+#define LCD_BUFFERED_OUTPUT_H
 
 #include "BMP_types.h"
 
@@ -32,6 +32,6 @@ void out_set_pixel(int x, RGBTRIPLE color); // NOLINT (readability-identifier-le
  */
 int out_flush_line(int y); // NOLINT (readability-identifier-length)
 
-#endif // LCDBUFFEREDOUTPUT_H
+#endif // LCD_BUFFERED_OUTPUT_H
 
 // EOF

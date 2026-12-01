@@ -1,3 +1,12 @@
+/**
+ ******************************************************************************
+ * @file    pixel_output.h
+ * @author  Tim Behrens, Nishan Khatiwada
+ * @brief   Aufgabe 3
+ * @date    November 2026
+ ******************************************************************************
+ */
+
 #ifndef PIXEL_OUTPUT_H
 #define PIXEL_OUTPUT_H
 

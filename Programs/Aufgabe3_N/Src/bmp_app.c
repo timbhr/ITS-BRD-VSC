@@ -1,6 +1,6 @@
 /**
  ******************************************************************************
- * @file    bmpApp.c
+ * @file    bmp_app.c
  * @author  Tim Behrens, Nishan Khatiwada
  * @brief   Aufgabe 3
  *          Processing sequence for one picture
@@ -8,7 +8,7 @@
  ******************************************************************************
  */
 
-#include "bmp_app.h"
+
 #include "BMP_types.h"
 #include "headers.h"
 #include <stdint.h>
@@ -16,6 +16,7 @@
 #include "errorhandler.h"
 #include "input.h"
 #include "compressed_BMP.h"
+#include "bmp_config.h"
 
 static BITMAPINFOHEADER info_hdr;
 static BITMAPFILEHEADER file_hdr;
@@ -27,6 +28,8 @@ static int check_format(const BITMAPINFOHEADER *info)
     CHECK_OR_RETURN(info->biWidth > 0, HEADER_ERR);
     CHECK_OR_RETURN(info->biHeight > 0, HEADER_ERR);
     CHECK_OR_RETURN(info->biClrUsed <= 256, HEADER_ERR);
+    CHECK_OR_RETURN(info->biWidth  <= MAX_IMG_WIDTH,  IMG_SIZE_ERR);
+    CHECK_OR_RETURN(info->biHeight <= MAX_IMG_HEIGHT, IMG_SIZE_ERR);
     return EOK;
 }
 
