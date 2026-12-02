@@ -23,8 +23,6 @@
 #include "LCD_GUI.h"
 #include "LCD_Touch.h"
 #include "error.h"
-#include "errorhandler.h" /* EOK */
-#include "fileHeader.h"   /* input_file_header */
 #include "fontsFLASH.h"
 #include "init.h"
 #include "input.h"        /* ask_transport, init_input */
@@ -57,12 +55,12 @@ int main(void) {
 
    while (1) 
    {
-      GUI_clear(BLACK);                 /* background for pixels not covered */
+      GUI_clear(BLACK);                 //background for pixels not covered
       open_nxt_file();
 
-      (void)handle_picture();           /* errors are shown by my_err_handler */
+      (void)handle_picture();           //errors are shown by my_err_handler
 
-      wait_for_s_i(BUTTON_S5);          /* picture stays until S5 is pressed */
+      wait_for_s_i(BUTTON_S5);          //picture stays until S5 is pressed
    }
 }
 // EOF

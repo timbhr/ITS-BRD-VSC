@@ -19,7 +19,7 @@ static int width;
 void line_clear(void)
 {
     for (int i = 0; i < width; i++) {
-        line[i].rgbtBlue  = 0;       /* background = black */
+        line[i].rgbtBlue  = 0;       // background = black
         line[i].rgbtGreen = 0;
         line[i].rgbtRed   = 0;
     }
