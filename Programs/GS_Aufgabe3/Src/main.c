@@ -23,8 +23,6 @@
 #include "LCD_GUI.h"
 #include "LCD_Touch.h"
 #include "error.h"
-#include "errorhandler.h" /* EOK */
-#include "fileHeader.h"   /* input_file_header */
 #include "fontsFLASH.h"
 #include "init.h"
 #include "input.h"        /* ask_transport, init_input */
@@ -57,17 +55,12 @@ int main(void) {
 
    while (1) 
    {
-      GUI_clear(BLACK);                 /* adjust the color macro */
-      
-      
-      open_nxt_file();                  /* next picture from the PC */
+      GUI_clear(BLACK); // background for pixels not covered
+      open_nxt_file();
 
-      if (EOK != handle_picture()) {
-         /* The error is already shown on the LCD by my_err_handler.
-            Nothing else to do here, the message stays visible. */
-      }
+      (void)handle_picture(); // errors are shown by my_err_handler
 
-      wait_for_s_i(BUTTON_S5);          /* picture or error stays until S5 is pressed */
+      wait_for_s_i(BUTTON_S5); // picture stays until S5 is pressed
    }
 }
 // EOF

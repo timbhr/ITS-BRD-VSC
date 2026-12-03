@@ -8,8 +8,8 @@
  ******************************************************************************
  */
 
-#ifndef LINEHANDLING_H
-#define LINEHANDLING_H
+#ifndef LINE_HANDLING_H
+#define LINE_HANDLING_H
 
 #include "BMP_types.h"
 
@@ -39,6 +39,6 @@ int scale_init(int w, int h); // NOLINT (readability-identifier-length)
  */
 int scale_add_line(int y, const RGBTRIPLE *line); // NOLINT (readability-identifier-length)
 
-#endif // LINEHANDLING_H
+#endif // LINE_HANDLING_H
 
 // EOF

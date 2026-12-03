@@ -1,6 +1,6 @@
 /**
  ******************************************************************************
- * @file    lineBuffer.h
+ * @file    line_buffer.h
  * @author  Tim Behrens, Nishan Khatiwada
  * @brief   Aufgabe 3
  *          Buffer for one decoded image line
@@ -8,8 +8,8 @@
  ******************************************************************************
  */
 
-#ifndef LINEBUFFER_H
-#define LINEBUFFER_H
+#ifndef LINE_BUFFER_H
+#define LINE_BUFFER_H
 
 #include "BMP_types.h"
 
@@ -47,6 +47,6 @@ int line_set_pixel(int x, RGBTRIPLE color); // NOLINT (readability-identifier-le
  */
 int line_finish(int y); // NOLINT (readability-identifier-length)
 
-#endif // LINEBUFFER_H
+#endif // LINE_BUFFER_H
 
 // EOF

@@ -201,12 +201,13 @@ project:
       files:
         # eigene Module
         - file: Inc/bmp_config.h
-        - file: Inc/bmpApp.h
-        - file: Inc/colorTable.h
-        - file: Inc/compressedBMP.h
-        - file: Inc/lineBuffer.h
-        - file: Inc/lineHandling.h
-        - file: Inc/LCDbufferedOutput.h
+        - file: Inc/bmp_app.h
+        - file: Inc/color_table.h
+        - file: Inc/compressed_BMP.h
+        - file: Inc/line_buffer.h
+        - file: Inc/line_handling.h
+        - file: Inc/LCD_buffered_output.h
+        - file: Inc/pixel_output.h
         # vorgegebene Module (Starthilfe)
         - file: Inc/BMP_types.h
         - file: Inc/MS_basetypes.h
@@ -230,12 +231,13 @@ project:
       files:
         - file: Src/main.c
         # eigene Module
-        - file: Src/bmpApp.c
-        - file: Src/colorTable.c
-        - file: Src/compressedBMP.c
-        - file: Src/lineBuffer.c
-        - file: Src/lineHandling.c
-        - file: Src/LCDbufferedOutput.c
+        - file: Src/bmp_app.c
+        - file: Src/color_table.c
+        - file: Src/compressed_BMP.c
+        - file: Src/line_buffer.c
+        - file: Src/line_handling.c
+        - file: Src/LCD_buffered_output.c
+        - file: Src/pixel_output.c
         # vorgegebene Module (Starthilfe, nicht veraendern)
         - file: Src/errorhandler.c
         - file: Src/fileHeader.c
