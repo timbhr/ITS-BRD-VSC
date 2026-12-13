@@ -1,0 +1,14 @@
+/**
+ ******************************************************************************
+ * @file    ow_rom.c
+ * @author  Tim Behrens, Nishan Khatiwada
+ * @brief   Aufgabe 4
+ *          1-Wire-Netzwerkschicht: ROM-Befehle zum Adressieren
+ *          der Sensoren (Read ROM, Match ROM, Skip ROM, Search ROM)
+ * @date    Dezember 2026
+ ******************************************************************************
+ */
+
+#include "ow_rom.h"
+
+// EOF

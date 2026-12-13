@@ -1,0 +1,9 @@
+{
+    "targetSet": {
+        "GS_Aufgabe4": {
+            "activeTargetType": "ITSboard"
+        }
+    },
+    "activeSolution": "../GS_Aufgabe4.csolution.yml",
+    "activeTarget": "ITSboard"
+}
