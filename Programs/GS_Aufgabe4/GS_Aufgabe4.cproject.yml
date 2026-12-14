@@ -189,6 +189,7 @@ project:
         - file: Inc/output.h
         - file: Inc/ow_gpio.h
         - file: Inc/ow_rom.h
+        - file: Inc/timekeeping.h
 
     # Benutzerdefinierte Programmdateien
     - group: Program/User/Src
@@ -200,6 +201,7 @@ project:
         - file: Src/output.c
         - file: Src/ow_gpio.c
         - file: Src/ow_rom.c
+        - file: Src/timekeeping.c
 
   components:
     - component: ARM::CMSIS:CORE
