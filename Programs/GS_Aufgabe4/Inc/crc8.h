@@ -12,6 +12,14 @@
 #ifndef CRC8_H
 #define CRC8_H
 
+#include <stdint.h>
+#include <stdbool.h>
+#include <stddef.h>
+
+uint8_t crc8_calc(const uint8_t *data, size_t length);
+
+bool crc8_check(const uint8_t *data, size_t length);
+
 #endif // CRC8_H
 
 // EOF

@@ -13,6 +13,12 @@
 #ifndef OW_GPIO_H
 #define OW_GPIO_H
 
-#endif // OW_GPIO_H
+void ow_gpio_init(void);
+
+void ow_pull_low(void);
+void ow_release(void);
+int ow_read_pin(void);
+
+#endif
 
 // EOF

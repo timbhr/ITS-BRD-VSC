@@ -12,6 +12,14 @@
 #ifndef OUTPUT_H
 #define OUTPUT_H
 
+#include "ow_rom.h"
+
+void out_init(void);
+
+void out_print_rom(int row, const OwRomId *id);
+
+void out_error(const char *msg);
+
 #endif // OUTPUT_H
 
 // EOF
