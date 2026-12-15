@@ -18,6 +18,8 @@ void out_init(void);
 
 void out_print_rom(int row, const OwRomId *id);
 
+void out_print_temp(int row, const OwRomId *id, double temp);
+
 void out_error(const char *msg);
 
 #endif // OUTPUT_H

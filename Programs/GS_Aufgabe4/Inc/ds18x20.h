@@ -10,8 +10,24 @@
  ******************************************************************************
  */
 
+
 #ifndef DS18X20_H
 #define DS18X20_H
+
+#include "ow_rom.h"
+
+#define DS18B20_FAMILY 0x28
+#define DS18S20_FAMILY 0x10
+
+#define DS_ERR_INVALID_ARG       -10
+#define DS_ERR_CRC               -11
+#define DS_ERR_UNKNOWN_FAMILY    -12
+#define DS_ERR_INVALID_SCRATCHPAD -13
+
+int ds_start_conversion_all(void);
+int ds_read_temp(const OwRomId *id, double *temp);
+
+#endif
 
 #endif // DS18X20_H
 

@@ -23,8 +23,18 @@ typedef struct
 #define OW_ERR_NO_PRESENCE -1
 #define OW_ERR_CRC         -2
 #define OW_ERR_INVALID_ARG -3
+#define OW_ERR_SEARCH_DONE -4
+
+void ow_search_reset(void);
+
+int ow_search_rom(OwRomId *id);
 
 int ow_read_rom(OwRomId *id);
+
+int ow_match_rom(const OwRomId *id);
+
+int ow_skip_rom(void);
+
 
 #endif // OW_ROM_H
 

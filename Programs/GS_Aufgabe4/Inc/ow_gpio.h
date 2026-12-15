@@ -16,9 +16,14 @@
 void ow_gpio_init(void);
 
 void ow_pull_low(void);
+
 void ow_release(void);
+
 int ow_read_pin(void);
 
-#endif
+void ow_strong_pullup_enable(void);
 
+void ow_strong_pullup_disable(void);
+
+#endif
 // EOF

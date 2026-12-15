@@ -26,6 +26,7 @@ uint8_t ow_read_bit(void);
 void ow_write_byte(uint8_t byte);
 uint8_t ow_read_byte(void);
 
-#endif // ONEWIRE_H
+#endif
+// ONEWIRE_H
 
 // EOF
