@@ -20,22 +20,22 @@ uint8_t crc8_calc(const uint8_t *data, size_t length)
     {
         uint8_t current_byte = data[i];
 
-        for (int bit = 0; bit < 8; bit++)
+        for (int bit = 0; bit < 8; bit++) // NOLINT(readability-magic-numbers): 8 bits per byte
         {
             // Check whether the lowest bits are different.
-            uint8_t mix = (crc ^ current_byte) & 0x01;
+            uint8_t mix = (uint8_t)((crc ^ current_byte) & 0x01U);
 
             // Shift the CRC one bit to the right.
-            crc >>= 1;
+            crc = (uint8_t)(crc >> 1U);
 
             // Apply the polynomial if necessary.
             if (mix != 0)
             {
-                crc ^= 0x8C;
+                crc = (uint8_t)(crc ^ 0x8CU); // NOLINT(readability-magic-numbers): polynomial X^8+X^5+X^4+1, bit reversed (AN27)
             }
 
             // Move to the next bit of the received byte.
-            current_byte >>= 1;
+            current_byte = (uint8_t)(current_byte >> 1U);
         }
     }
 

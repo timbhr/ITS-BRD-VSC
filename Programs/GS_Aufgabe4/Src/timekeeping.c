@@ -41,7 +41,7 @@ void time_delay_us(uint32_t micros) {
 
    /* Differenz statt Endzeitpunkt vergleichen, damit ein Ueberlauf des
       32-Bit-Zaehlers waehrend des Wartens nicht stoert */
-   while ((uint32_t)(getTimeStamp() - start) < ticks) {
+   while ((getTimeStamp() - start) < ticks) {
       /* aktiv warten */
    }
 }

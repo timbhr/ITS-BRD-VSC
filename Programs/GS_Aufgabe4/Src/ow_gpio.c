@@ -21,7 +21,7 @@
  */
 void ow_gpio_init(void)
 {
-    GPIO_InitTypeDef GPIO_InitStruct = {0};
+    GPIO_InitTypeDef GPIO_InitStruct = {0}; // NOLINT(readability-identifier-naming): name taken from the HAL examples
 
     /* Enable clock for GPIO port D */
     __HAL_RCC_GPIOD_CLK_ENABLE();
@@ -70,6 +70,33 @@ void ow_release(void)
 int ow_read_pin(void)
 {
     return (int)HAL_GPIO_ReadPin(GPIOD, GPIO_PIN_0);
+}
+
+/**
+ * @brief Switch PD0 to push-pull HIGH (strong pull-up).
+ *
+ * Only the output type register is changed, so the switch takes a few
+ * clock cycles (the sensor expects it within 10 us after Convert T).
+ */
+void ow_strong_pullup_enable(void)
+{
+    /* Output level 1 first, so the bus never sees a LOW glitch */
+    HAL_GPIO_WritePin(GPIOD, GPIO_PIN_0, GPIO_PIN_SET);
+
+    /* OTYPER bit = 0: push-pull */
+    GPIOD->OTYPER &= ~(uint32_t)GPIO_PIN_0;
+}
+
+/**
+ * @brief Switch PD0 back to open drain, bus stays released (HIGH).
+ */
+void ow_strong_pullup_disable(void)
+{
+    /* OTYPER bit = 1: open drain */
+    GPIOD->OTYPER |= (uint32_t)GPIO_PIN_0;
+
+    /* Output level 1 = bus released */
+    HAL_GPIO_WritePin(GPIOD, GPIO_PIN_0, GPIO_PIN_SET);
 }
 
 // EOF
